@@ -1,10 +1,10 @@
 {
   "store": {
     "name": "Alberto Watch Company",
-    "location": "New Delhi, India",
-    "address": "12 Heritage Lane, City Centre",
+    "location": "Karachi, Pakistan",
+    "address": "Karachi, Pakistan",
     "hours": "Monday-Saturday, 10:00 AM-7:00 PM",
-    "currency": "INR"
+    "currency": "PKR"
   },
   "products": [
     {
@@ -12,8 +12,8 @@
       "name": "Heritage Gold",
       "category": "classic",
       "description": "An understated classic with a warm gold finish.",
-      "details": "A timeless gold-tone design for everyday occasions. Visit our New Delhi store for more details.",
-      "price": "₹18,900",
+      "details": "A timeless gold-tone design for everyday occasions. Visit our Karachi store for more details.",
+      "price": "PKR 18,900",
       "image": "assests/images/Antique Watch for Men&Boys.jpg",
       "imageAlt": "Gold-tone classic wristwatch"
     },
@@ -23,7 +23,7 @@
       "category": "luxury",
       "description": "A refined black finish with a confident presence.",
       "details": "A polished black watch with a versatile silhouette, selected for its elegant everyday style.",
-      "price": "₹32,900",
+      "price": "PKR 32,900",
       "image": "assests/images/Luxury Black Wrist Watch _ Elegant Men's Watch Aesthetic _ Premium Fashion Accessory.jpg",
       "imageAlt": "Black luxury wristwatch"
     },
@@ -33,9 +33,9 @@
       "category": "sport",
       "description": "A versatile companion for active days and weekends.",
       "details": "A silver sport-inspired watch made for an active routine. Ask our team about its features in store.",
-      "price": "₹24,900",
-      "image": "assests/images/961940801673235093.jpg",
-      "imageAlt": "Silver sport wristwatch"
+      "price": "PKR 24,900",
+      "image": "https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?auto=format&fit=crop&w=900&q=80",
+      "imageAlt": "Silver and black analog wristwatch"
     },
     {
       "id": "motion-one",
@@ -43,9 +43,9 @@
       "category": "smart",
       "description": "A modern smart watch for life on the move.",
       "details": "A contemporary smart watch for connected everyday living. Visit us to learn more about available features.",
-      "price": "₹15,900",
-      "image": "assests/images/961940801673235093.jpg",
-      "imageAlt": "Modern smart wristwatch"
+      "price": "PKR 15,900",
+      "image": "https://images.unsplash.com/photo-1614106765035-bceac4ac1911?auto=format&fit=crop&w=900&q=80",
+      "imageAlt": "Silver smartwatch with a leather strap"
     }
   ]
 }
