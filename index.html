@@ -3,28 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Alberto Watch Company | Luxury, Classic & Smart Watches</title>
-    <meta name="description" content="Discover classic, luxury, sport and smart watches at Alberto Watch Company. Visit our New Delhi store for watch sales, repairs and appraisals.">
-    <meta name="keywords" content="Alberto watches, luxury watches, classic watches, smart watches, sport watches, watch store New Delhi, watch repair">
-    <meta name="author" content="Alberto Watch Company">
-    <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#212529">
+    <title>Alberto Watch Company | Time, beautifully considered</title>
+    <meta name="description" content="Discover thoughtfully selected classic, luxury, sport and smart watches at Alberto Watch Company in New Delhi.">
+    <meta name="theme-color" content="#17211e">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Alberto Watch Company">
-    <meta property="og:description" content="Explore classic, luxury, sport and smart watches for every occasion.">
+    <meta property="og:description" content="Thoughtfully selected watches, made for every moment. Visit our New Delhi store.">
     <meta property="og:image" content="assests/images/NEW CAYMAN BRONZE_ THE SKIN DIVER REINVENTED.jpg">
     <meta property="og:locale" content="en_IN">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Alberto Watch Company">
-    <meta name="twitter:description" content="Shop classic, luxury, sport and smart watches at Alberto Watch Company.">
-    <meta name="twitter:image" content="assests/images/NEW CAYMAN BRONZE_ THE SKIN DIVER REINVENTED.jpg">
     <link rel="stylesheet" href="assests/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "Store",
         "name": "Alberto Watch Company",
-        "description": "Watch sales, repair and appraisal store offering classic, luxury, sport and smart watches.",
+        "description": "A New Delhi destination for classic, luxury, sport and smart watches.",
         "telephone": "+91-11-4000-1987",
         "email": "hello@albertowatches.example",
         "address": {
@@ -36,268 +33,849 @@
         "openingHours": "Mo-Sa 10:00-19:00"
     }
     </script>
-
     <style>
+        :root {
+            --ink: #17211e;
+            --muted: #707873;
+            --paper: #f7f6f2;
+            --white: #fff;
+            --accent: #bd8a55;
+            --line: #e8e5de;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 96px;
+        }
+
         body {
-            padding-bottom: 40px;
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: "DM Sans", sans-serif;
+        }
+
+        h1, h2, h3, .brand-name {
+            font-family: "Playfair Display", Georgia, serif;
+        }
+
+        .utility-bar {
+            background: var(--ink);
+            color: rgba(255, 255, 255, .78);
+            font-size: .76rem;
+            letter-spacing: .04em;
+        }
+
+        .utility-bar .container {
+            min-height: 38px;
+        }
+
+        .utility-dot {
+            color: var(--accent);
+        }
+
+        .site-nav {
+            background: rgba(255, 255, 255, .97);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .navbar-brand {
+            color: var(--ink);
+            line-height: 1;
+        }
+
+        .brand-name {
+            display: block;
+            font-size: 1.45rem;
+            letter-spacing: .09em;
+        }
+
+        .brand-caption {
+            display: block;
+            margin-top: .35rem;
+            color: var(--muted);
+            font-size: .58rem;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+        }
+
+        .navbar-nav .nav-link {
+            color: #49534e;
+            font-size: .9rem;
+            padding-right: .9rem !important;
+            padding-left: .9rem !important;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link:focus {
+            color: var(--accent);
+        }
+
+        .btn-brand {
+            border: 1px solid var(--ink);
+            border-radius: 2px;
+            background: var(--ink);
+            color: var(--white);
+            font-size: .82rem;
+            font-weight: 600;
+            letter-spacing: .04em;
+            padding: .72rem 1.2rem;
+        }
+
+        .btn-brand:hover,
+        .btn-brand:focus {
+            border-color: #293a33;
+            background: #293a33;
+            color: var(--white);
+        }
+
+        .location-ticker {
+            overflow: hidden;
+            background: #eee9df;
+            color: #5e625b;
+            font-size: .74rem;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+        }
+
+        .ticker-track {
+            display: flex;
+            min-width: max-content;
+            padding: .72rem 1rem;
+            animation: ticker-scroll 30s linear infinite;
+        }
+
+        .ticker-group {
+            display: flex;
+            gap: 2.5rem;
+            padding-right: 2.5rem;
+        }
+
+        .ticker-item::before {
+            content: "✦";
+            margin-right: .65rem;
+            color: var(--accent);
         }
 
         .hero {
-            background: #eeeeee;
+            position: relative;
+            overflow: hidden;
+            background: #e9e6de;
         }
 
-        .hero img {
+        .hero-copy {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+
+        .eyebrow {
+            color: #99734d;
+            font-size: .72rem;
+            font-weight: 700;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            max-width: 570px;
+            margin: 1rem 0;
+            font-size: clamp(2.8rem, 5vw, 4.65rem);
+            line-height: 1.08;
+        }
+
+        .hero-copy p {
+            max-width: 430px;
+            color: #626963;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .hero-image-wrap {
+            position: relative;
+            min-height: 430px;
+        }
+
+        .hero-image {
+            position: absolute;
+            inset: 0;
             width: 100%;
-            height: 300px;
+            height: 100%;
             object-fit: cover;
+            object-position: center;
+        }
+
+        .hero-note {
+            position: absolute;
+            right: 1rem;
+            bottom: 1rem;
+            padding: .85rem 1rem;
+            background: rgba(255, 255, 255, .92);
+            color: var(--ink);
+            font-size: .78rem;
+            letter-spacing: .05em;
+        }
+
+        .section-space {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+
+        .section-heading {
+            margin-bottom: .65rem;
+            font-size: clamp(2rem, 3vw, 2.7rem);
+        }
+
+        .section-intro {
+            max-width: 540px;
+            margin: 0 auto;
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        .filter-button {
+            border: 1px solid #d8d5ce;
+            border-radius: 2px;
+            background: transparent;
+            color: #545d57;
+            font-size: .8rem;
+            padding: .55rem 1rem;
+        }
+
+        .filter-button:hover,
+        .filter-button.active {
+            border-color: var(--ink);
+            background: var(--ink);
+            color: var(--white);
+        }
+
+        .watch-card {
+            height: 100%;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            border-radius: 0;
+            background: var(--white);
+            transition: transform .2s ease, box-shadow .2s ease;
+        }
+
+        .watch-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 34px rgba(23, 33, 30, .09);
         }
 
         .watch-img {
-            height: 220px;
+            width: 100%;
+            height: 255px;
             object-fit: cover;
+            background: #eeece7;
+        }
+
+        .watch-card .card-body {
+            padding: 1.35rem;
+        }
+
+        .watch-category {
+            color: #99734d;
+            font-size: .66rem;
+            font-weight: 700;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+        }
+
+        .watch-card h3 {
+            margin: .5rem 0;
+            font-size: 1.35rem;
+        }
+
+        .watch-description {
+            min-height: 48px;
+            color: var(--muted);
+            font-size: .88rem;
+            line-height: 1.6;
+        }
+
+        .watch-price {
+            font-size: 1rem;
+            font-weight: 700;
+        }
+
+        .text-link {
+            color: var(--ink);
+            font-size: .82rem;
+            font-weight: 700;
+            text-decoration-color: var(--accent);
+            text-underline-offset: 4px;
+        }
+
+        .text-link:hover {
+            color: #99734d;
+        }
+
+        .benefits {
+            background: var(--ink);
+            color: var(--white);
+        }
+
+        .benefit {
+            padding: 1.4rem;
+            border-right: 1px solid rgba(255, 255, 255, .14);
+        }
+
+        .benefit:last-child {
+            border-right: 0;
+        }
+
+        .benefit-mark {
+            margin-bottom: .7rem;
+            color: #d3a775;
+            font-size: 1.25rem;
+        }
+
+        .benefit h3 {
+            font-family: "DM Sans", sans-serif;
+            font-size: .96rem;
+            font-weight: 600;
+        }
+
+        .benefit p {
+            margin-bottom: 0;
+            color: rgba(255, 255, 255, .66);
+            font-size: .82rem;
+            line-height: 1.7;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .signup-banner {
+            background: #e9e6de;
+        }
+
+        .store-panel {
+            height: 100%;
+            padding: 2rem;
+            border: 1px solid var(--line);
+            background: var(--white);
+        }
+
+        .store-panel p {
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        .site-footer {
+            background: var(--ink);
+            color: rgba(255, 255, 255, .7);
+        }
+
+        .site-footer .brand-name {
+            color: var(--white);
+        }
+
+        .site-footer a {
+            color: rgba(255, 255, 255, .78);
+            text-decoration: none;
+        }
+
+        .site-footer a:hover {
+            color: #d3a775;
+        }
+
+        .site-footer .footer-rule {
+            border-color: rgba(255, 255, 255, .15);
+        }
+
+        .modal-content {
+            border: 0;
+            border-radius: 2px;
+        }
+
+        .form-control {
+            min-height: 46px;
+            border-color: #d8d5ce;
+            border-radius: 2px;
+        }
+
+        .form-control:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 .2rem rgba(189, 138, 85, .15);
+        }
+
+        @media (max-width: 767.98px) {
+            .utility-bar .container {
+                justify-content: center !important;
+                gap: .45rem;
+                padding-top: .55rem;
+                padding-bottom: .55rem;
+                text-align: center;
+            }
+
+            .utility-separator {
+                display: none;
+            }
+
+            .hero-copy {
+                padding-top: 3.5rem;
+                padding-bottom: 3rem;
+            }
+
+            .hero-image-wrap {
+                min-height: 300px;
+            }
+
+            .benefit {
+                border-right: 0;
+                border-bottom: 1px solid rgba(255, 255, 255, .14);
+            }
+
+            .benefit:last-child {
+                border-bottom: 0;
+            }
+
+            .section-space {
+                padding-top: 3.7rem;
+                padding-bottom: 3.7rem;
+            }
+        }
+
+        @keyframes ticker-scroll {
+            to { transform: translateX(-50%); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
         }
     </style>
 </head>
-
 <body>
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container">
-            <a class="navbar-brand" href="#">ALBERTO</a>
+    <div class="utility-bar">
+        <div class="container d-flex align-items-center justify-content-between flex-wrap">
+            <span><span class="utility-dot">●</span> 12 Heritage Lane, New Delhi</span>
+            <span class="utility-separator">|</span>
+            <span id="dateTime" aria-live="off">Loading local time…</span>
+            <span class="utility-separator">|</span>
+            <span>Mon–Sat · 10:00 AM–7:00 PM <span class="utility-separator">|</span> Visitors: <span id="visitorCount">—</span></span>
+        </div>
+    </div>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#menu">
+    <nav class="navbar navbar-expand-lg site-nav sticky-top" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand" href="#home" aria-label="Alberto Watch Company home">
+                <span class="brand-name">ALBERTO</span>
+                <span class="brand-caption">Watch Company</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-
             <div class="collapse navbar-collapse" id="menu">
-                <div class="navbar-nav ms-auto">
-                    <a class="nav-link" href="#products">Products</a>
-                    <a class="nav-link" href="#technology">Technology</a>
+                <div class="navbar-nav ms-auto align-items-lg-center">
+                    <a class="nav-link" href="#collection">Collection</a>
+                    <a class="nav-link" href="#craft">Our promise</a>
                     <a class="nav-link" href="#gallery">Gallery</a>
-                    <a class="nav-link" href="#store">Store</a>
-                    <a class="nav-link" href="#contact">Contact</a>
+                    <a class="nav-link" href="#visit">Visit us</a>
+                    <button class="btn btn-brand ms-lg-3 mt-2 mt-lg-0" type="button"
+                            data-bs-toggle="modal" data-bs-target="#signupModal" id="signupNavButton">
+                        Join Alberto
+                    </button>
                 </div>
-
-                <span class="text-white ms-3">
-                    Visitors: <span id="visitorCount">1</span>
-                </span>
             </div>
         </div>
     </nav>
 
-    <!-- Home -->
+    <div class="location-ticker" aria-label="Store location and services">
+        <div class="ticker-track">
+            <div class="ticker-group">
+                <span class="ticker-item">New Delhi, India</span>
+                <span class="ticker-item">12 Heritage Lane, City Centre</span>
+                <span class="ticker-item">Personal watch consultations</span>
+                <span class="ticker-item">Repairs &amp; appraisals</span>
+            </div>
+            <div class="ticker-group" aria-hidden="true">
+                <span class="ticker-item">New Delhi, India</span>
+                <span class="ticker-item">12 Heritage Lane, City Centre</span>
+                <span class="ticker-item">Personal watch consultations</span>
+                <span class="ticker-item">Repairs &amp; appraisals</span>
+            </div>
+        </div>
+    </div>
+
     <main>
-    <section class="hero py-5" aria-labelledby="home-title">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-6">
-                    <h1 id="home-title">Alberto Watch Company</h1>
-                    <p>Find beautiful watches for every occasion.</p>
-                    <a href="#products" class="btn btn-dark">View Watches</a>
-                </div>
-
-                <div class="col-md-6 mt-3">
-                    <img src="assests/images/NEW CAYMAN BRONZE_ THE SKIN DIVER REINVENTED.jpg"
-                         alt="Watch">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Products -->
-    <section class="container py-5" id="products" aria-labelledby="products-title">
-        <h2 id="products-title">Our Watches</h2>
-
-        <button class="btn btn-dark btn-sm filter" onclick="showProducts('all')">All</button>
-        <button class="btn btn-outline-dark btn-sm filter" onclick="showProducts('classic')">Classic</button>
-        <button class="btn btn-outline-dark btn-sm filter" onclick="showProducts('luxury')">Luxury</button>
-        <button class="btn btn-outline-dark btn-sm filter" onclick="showProducts('sport')">Sport</button>
-        <button class="btn btn-outline-dark btn-sm filter" onclick="showProducts('smart')">Smart</button>
-
-        <div class="row g-3 mt-2">
-            <div class="col-md-4 watch-card" data-category="classic">
-                <div class="card">
-                    <img src="assests/images/Antique Watch for Men&amp;Boys.jpg"
-                         class="card-img-top watch-img" alt="Gold Watch">
-                    <div class="card-body">
-                        <h3 class="h5">Heritage Gold</h3>
-                        <p>Classic gold watch.</p>
-                        <p><strong>₹18,900</strong></p>
-                        <button class="btn btn-dark btn-sm" onclick="showDetails('Heritage Gold', 'Classic gold watch', '₹18,900')">
-                            Details
-                        </button>
+        <section class="hero" id="home" aria-labelledby="home-title">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 hero-copy">
+                        <div class="eyebrow">The Alberto edit · New Delhi</div>
+                        <h1 id="home-title">Time, beautifully considered.</h1>
+                        <p>Discover thoughtfully selected timepieces that make every moment feel like your own.</p>
+                        <a class="btn btn-brand mt-2" href="#collection">Explore the collection <span aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="col-lg-6 hero-image-wrap">
+                        <img class="hero-image"
+                             src="assests/images/NEW CAYMAN BRONZE_ THE SKIN DIVER REINVENTED.jpg"
+                             alt="A bronze diver watch from the Alberto collection">
+                        <div class="hero-note">A considered collection. A lifetime of moments.</div>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <div class="col-md-4 watch-card" data-category="luxury">
-                <div class="card">
-                    <img src="assests/images/Luxury Black Wrist Watch _ Elegant Men's Watch Aesthetic _ Premium Fashion Accessory.jpg"
-                         class="card-img-top watch-img" alt="Black Watch">
-                    <div class="card-body">
-                        <h3 class="h5">Midnight Classic</h3>
-                        <p>Luxury black watch.</p>
-                        <p><strong>₹32,900</strong></p>
-                        <button class="btn btn-dark btn-sm" onclick="showDetails('Midnight Classic', 'Luxury black watch', '₹32,900')">
-                            Details
-                        </button>
+        <section class="container section-space" id="collection" aria-labelledby="collection-title">
+            <div class="text-center mb-4">
+                <div class="eyebrow mb-2">Made for your moments</div>
+                <h2 class="section-heading" id="collection-title">Explore the collection</h2>
+                <p class="section-intro">From timeless everyday pieces to performance-ready companions, find the watch that feels like you.</p>
+            </div>
+            <div class="d-flex justify-content-center flex-wrap gap-2 mb-4" aria-label="Filter watches">
+                <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All watches</button>
+                <button class="filter-button" type="button" data-filter="classic" aria-pressed="false">Classic</button>
+                <button class="filter-button" type="button" data-filter="luxury" aria-pressed="false">Luxury</button>
+                <button class="filter-button" type="button" data-filter="sport" aria-pressed="false">Sport</button>
+                <button class="filter-button" type="button" data-filter="smart" aria-pressed="false">Smart</button>
+            </div>
+            <p class="text-center small text-danger" id="catalogStatus" role="status" hidden></p>
+            <div class="row g-4" id="watchGrid" aria-live="polite"></div>
+        </section>
+
+        <section class="benefits py-4" id="craft" aria-label="The Alberto promise">
+            <div class="container">
+                <div class="row text-center">
+                    <div class="col-md-4 benefit">
+                        <div class="benefit-mark" aria-hidden="true">✦</div>
+                        <h3>Thoughtfully selected</h3>
+                        <p>Pieces chosen for their design, quality and lasting appeal.</p>
+                    </div>
+                    <div class="col-md-4 benefit">
+                        <div class="benefit-mark" aria-hidden="true">◇</div>
+                        <h3>Personal guidance</h3>
+                        <p>Friendly, one-to-one help finding the right timepiece for you.</p>
+                    </div>
+                    <div class="col-md-4 benefit">
+                        <div class="benefit-mark" aria-hidden="true">⌁</div>
+                        <h3>Care that continues</h3>
+                        <p>Visit us for watch repairs, servicing and appraisals.</p>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <div class="col-md-4 watch-card" data-category="sport">
-                <div class="card">
-                    <img src="assests/images/961940801673235093.jpg"
-                         class="card-img-top watch-img" alt="Sport Watch">
-                    <div class="card-body">
-                        <h3 class="h5">Silver Sport</h3>
-                        <p>Watch for active people.</p>
-                        <p><strong>₹24,900</strong></p>
-                        <button class="btn btn-dark btn-sm" onclick="showDetails('Silver Sport', 'Watch for active people', '₹24,900')">
-                            Details
-                        </button>
+        <section class="container section-space" id="gallery" aria-labelledby="gallery-title">
+            <div class="text-center mb-4">
+                <div class="eyebrow mb-2">Details worth noticing</div>
+                <h2 class="section-heading" id="gallery-title">A closer look</h2>
+            </div>
+            <div class="row g-3">
+                <div class="col-6 col-lg-3">
+                    <img class="gallery-img" src="assests/images/Antique Watch for Men&amp;Boys.jpg" alt="Classic gold watch detail" loading="lazy">
+                </div>
+                <div class="col-6 col-lg-3">
+                    <img class="gallery-img" src="assests/images/Luxury Black Wrist Watch _ Elegant Men's Watch Aesthetic _ Premium Fashion Accessory.jpg" alt="Black luxury watch detail" loading="lazy">
+                </div>
+                <div class="col-6 col-lg-3">
+                    <img class="gallery-img" src="assests/images/NEW CAYMAN BRONZE_ THE SKIN DIVER REINVENTED.jpg" alt="Bronze diver watch detail" loading="lazy">
+                </div>
+                <div class="col-6 col-lg-3">
+                    <img class="gallery-img" src="assests/images/961940801673235093.jpg" alt="Sport watch detail" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="signup-banner py-5">
+            <div class="container text-center py-2">
+                <div class="eyebrow mb-2">A little more Alberto</div>
+                <h2 class="section-heading">Good time looks good on you.</h2>
+                <p class="section-intro mb-4">Join our list for collection highlights and news from our New Delhi store.</p>
+                <button class="btn btn-brand" type="button" data-bs-toggle="modal" data-bs-target="#signupModal">
+                    Sign up for updates
+                </button>
+            </div>
+        </section>
+
+        <section class="container section-space" id="visit" aria-labelledby="visit-title">
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-5">
+                    <div class="eyebrow mb-2">Come say hello</div>
+                    <h2 class="section-heading" id="visit-title">Visit our store</h2>
+                    <p class="section-intro mb-4 mx-0">Step in, take your time, and find the watch that feels right. Our team is here to help.</p>
+                    <a href="mailto:hello@albertowatches.example" class="text-link">Get in touch <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="col-lg-7">
+                    <div class="store-panel">
+                        <h3 class="h4 mb-3">Alberto Watch Company</h3>
+                        <p class="mb-2"><strong>Address</strong><br>12 Heritage Lane, City Centre<br>New Delhi, India</p>
+                        <p class="mb-2"><strong>Hours</strong><br>Monday–Saturday, 10:00 AM–7:00 PM</p>
+                        <p class="mb-0"><strong>Contact</strong><br><a href="tel:+911140001987" class="text-link">+91 11 4000 1987</a> · <a href="mailto:hello@albertowatches.example" class="text-link">Email us</a></p>
                     </div>
                 </div>
             </div>
-
-            <div class="col-md-4 watch-card" data-category="smart">
-                <div class="card">
-                    <img src="assests/images/961940801673235093.jpg"
-                         class="card-img-top watch-img" alt="Smart Watch">
-                    <div class="card-body">
-                        <h3 class="h5">Motion One</h3>
-                        <p>Modern smart watch.</p>
-                        <p><strong>₹15,900</strong></p>
-                        <button class="btn btn-dark btn-sm" onclick="showDetails('Motion One', 'Modern smart watch', '₹15,900')">
-                            Details
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Technology -->
-    <section class="bg-light py-5" id="technology" aria-labelledby="technology-title">
-        <div class="container">
-            <h2 id="technology-title">Technology</h2>
-            <p>Our watches use good movements and strong materials.</p>
-        </div>
-    </section>
-
-    <!-- Gallery -->
-    <section class="container py-5" id="gallery" aria-labelledby="gallery-title">
-        <h2 id="gallery-title">Gallery</h2>
-        <div class="row g-3">
-            <div class="col-6 col-md-3">
-                <img src="assests/images/Antique Watch for Men&amp;Boys.jpg"
-                     class="img-fluid" alt="Classic watch">
-            </div>
-            <div class="col-6 col-md-3">
-                <img src="assests/images/Luxury Black Wrist Watch _ Elegant Men's Watch Aesthetic _ Premium Fashion Accessory.jpg"
-                     class="img-fluid" alt="Luxury watch">
-            </div>
-            <div class="col-6 col-md-3">
-                <img src="assests/images/NEW CAYMAN BRONZE_ THE SKIN DIVER REINVENTED.jpg"
-                     class="img-fluid" alt="Bronze watch">
-            </div>
-            <div class="col-6 col-md-3">
-                <img src="assests/images/961940801673235093.jpg"
-                     class="img-fluid" alt="Sport watch">
-            </div>
-        </div>
-    </section>
-
-    <!-- Store -->
-    <section class="bg-light py-5" id="store" aria-labelledby="store-title">
-        <div class="container">
-            <h2 id="store-title">Store</h2>
-            <p>12 Heritage Lane, City Centre, New Delhi</p>
-            <p>Monday-Saturday: 10:00 AM - 7:00 PM</p>
-        </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="container py-5" id="contact" aria-labelledby="contact-title">
-        <h2 id="contact-title">Contact Us</h2>
-        <p>Email: hello@albertowatches.example</p>
-        <p>Phone: +91 11 4000 1987</p>
-    </section>
+        </section>
     </main>
 
-    <!-- Footer -->
-    <div class="bg-dark text-white text-center p-3">
-        Alberto Watch Company
-    </div>
+    <footer class="site-footer py-4">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+                <div>
+                    <span class="brand-name">ALBERTO</span>
+                    <div class="small mt-1">Time, beautifully considered.</div>
+                </div>
+                <div class="d-flex flex-wrap gap-3 small">
+                    <a href="#collection">Collection</a>
+                    <a href="#visit">Visit us</a>
+                    <a href="mailto:hello@albertowatches.example">Contact</a>
+                </div>
+            </div>
+            <hr class="footer-rule my-3">
+            <div class="small">© <span id="currentYear"></span> Alberto Watch Company. All rights reserved.</div>
+        </div>
+    </footer>
 
-    <!-- Date and Time -->
-    <div class="bg-secondary text-white text-center p-2 fixed-bottom">
-        <span id="dateTime"></span>
-    </div>
-
-    <!-- Details Popup -->
-    <div class="modal fade" id="watchModal" tabindex="-1">
-        <div class="modal-dialog">
+    <div class="modal fade" id="watchModal" tabindex="-1" aria-labelledby="watchName" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h3 class="h5" id="watchName"></h3>
-                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                    <div>
+                        <div class="watch-category" id="watchCategory"></div>
+                        <h2 class="h4 mb-0 mt-1" id="watchName"></h2>
+                    </div>
+                    <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">
-                    <p id="watchDetails"></p>
+                    <p id="watchDetails" class="text-secondary"></p>
                     <strong id="watchPrice"></strong>
+                </div>
+                <div class="modal-footer">
+                    <a href="#visit" class="btn btn-brand" data-bs-dismiss="modal">Enquire in store</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <div>
+                        <div class="eyebrow mb-1">Stay in the know</div>
+                        <h2 class="h3 mb-0" id="signupTitle">Join Alberto</h2>
+                    </div>
+                    <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body pt-3">
+                    <p class="small text-secondary">Sign up for collection highlights and news. This demo saves your details in this browser only.</p>
+                    <form id="signupForm">
+                        <div class="mb-3">
+                            <label class="form-label" for="signupName">Full name</label>
+                            <input class="form-control" id="signupName" name="name" type="text" autocomplete="name" maxlength="80" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="signupEmail">Email address</label>
+                            <input class="form-control" id="signupEmail" name="email" type="email" autocomplete="email" maxlength="254" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="signupPhone">Phone <span class="text-secondary">(optional)</span></label>
+                            <input class="form-control" id="signupPhone" name="phone" type="tel" autocomplete="tel" maxlength="24">
+                        </div>
+                        <p class="small mb-3" id="signupStatus" role="status" aria-live="polite"></p>
+                        <button class="btn btn-brand w-100" type="submit">Create my sign-up</button>
+                    </form>
                 </div>
             </div>
         </div>
     </div>
 
     <script src="assests/js/bootstrap.bundle.min.js"></script>
-
     <script>
-        // Show selected watch category
-        function showProducts(category) {
-            var cards = document.querySelectorAll(".watch-card");
+        "use strict";
 
-            for (var i = 0; i < cards.length; i++) {
-                if (category == "all" || cards[i].getAttribute("data-category") == category) {
-                    cards[i].style.display = "block";
-                } else {
-                    cards[i].style.display = "none";
+        var catalog = [];
+        var signupStorageKey = "albertoSignups";
+
+        function escapeHtml(value) {
+            return String(value).replace(/[&<>"']/g, function (character) {
+                return {
+                    "&": "&amp;",
+                    "<": "&lt;",
+                    ">": "&gt;",
+                    "\"": "&quot;",
+                    "'": "&#39;"
+                }[character];
+            });
+        }
+
+        function renderProducts(category) {
+            var grid = document.getElementById("watchGrid");
+            var visibleProducts = catalog.filter(function (product) {
+                return category === "all" || product.category === category;
+            });
+
+            grid.innerHTML = visibleProducts.map(function (product) {
+                return '<div class="col-sm-6 col-lg-4">' +
+                    '<article class="card watch-card">' +
+                    '<img class="watch-img" src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.imageAlt) + '" loading="lazy">' +
+                    '<div class="card-body d-flex flex-column">' +
+                    '<div class="watch-category">' + escapeHtml(product.category) + '</div>' +
+                    '<h3>' + escapeHtml(product.name) + '</h3>' +
+                    '<p class="watch-description">' + escapeHtml(product.description) + '</p>' +
+                    '<div class="d-flex justify-content-between align-items-center mt-auto pt-2">' +
+                    '<span class="watch-price">' + escapeHtml(product.price) + '</span>' +
+                    '<button class="btn btn-link text-link p-0" type="button" data-product-id="' + escapeHtml(product.id) + '">Discover <span aria-hidden="true">→</span></button>' +
+                    '</div></div></article></div>';
+            }).join("");
+
+            grid.querySelectorAll("[data-product-id]").forEach(function (button) {
+                button.addEventListener("click", function () {
+                    showDetails(button.getAttribute("data-product-id"));
+                });
+            });
+        }
+
+        function showDetails(productId) {
+            var product = catalog.find(function (item) {
+                return item.id === productId;
+            });
+
+            if (!product) {
+                return;
+            }
+
+            document.getElementById("watchCategory").textContent = product.category;
+            document.getElementById("watchName").textContent = product.name;
+            document.getElementById("watchDetails").textContent = product.details;
+            document.getElementById("watchPrice").textContent = product.price;
+            bootstrap.Modal.getOrCreateInstance(document.getElementById("watchModal")).show();
+        }
+
+        function showTime() {
+            var now = new Date();
+            var formatted = new Intl.DateTimeFormat("en-IN", {
+                timeZone: "Asia/Kolkata",
+                weekday: "short",
+                day: "2-digit",
+                month: "short",
+                year: "numeric",
+                hour: "2-digit",
+                minute: "2-digit",
+                second: "2-digit",
+                hour12: true
+            }).format(now);
+            document.getElementById("dateTime").textContent = formatted + " IST";
+        }
+
+        function updateVisitorCount() {
+            var countLabel = document.getElementById("visitorCount");
+            try {
+                var count = Number(localStorage.getItem("visitorCount") || 0) + 1;
+                localStorage.setItem("visitorCount", String(count));
+                if (countLabel) {
+                    countLabel.textContent = String(count);
                 }
+            } catch (error) {
+                console.error("Visitor count could not be saved in this browser.", error);
             }
         }
 
-        // Show watch details
-        function showDetails(name, details, price) {
-            document.getElementById("watchName").innerHTML = name;
-            document.getElementById("watchDetails").innerHTML = details;
-            document.getElementById("watchPrice").innerHTML = price;
-
-            var modal = new bootstrap.Modal(document.getElementById("watchModal"));
-            modal.show();
+        function updateSignupButton() {
+            try {
+                var signups = JSON.parse(localStorage.getItem(signupStorageKey) || "[]");
+                if (signups.length > 0) {
+                    var firstName = signups[signups.length - 1].name.split(/\s+/)[0];
+                    document.getElementById("signupNavButton").textContent = "Welcome, " + firstName;
+                }
+            } catch (error) {
+                console.error("Saved sign-up data could not be read.", error);
+            }
         }
 
-        // Visitor count
-        var count = localStorage.getItem("visitorCount");
+        document.querySelectorAll("[data-filter]").forEach(function (button) {
+            button.addEventListener("click", function () {
+                document.querySelectorAll("[data-filter]").forEach(function (filterButton) {
+                    var selected = filterButton === button;
+                    filterButton.classList.toggle("active", selected);
+                    filterButton.setAttribute("aria-pressed", String(selected));
+                });
+                renderProducts(button.getAttribute("data-filter"));
+            });
+        });
 
-        if (count == null) {
-            count = 1;
-        } else {
-            count = Number(count) + 1;
+        document.getElementById("signupForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+            var form = event.currentTarget;
+            var status = document.getElementById("signupStatus");
+            var signup = {
+                name: form.elements.name.value.trim(),
+                email: form.elements.email.value.trim().toLowerCase(),
+                phone: form.elements.phone.value.trim(),
+                createdAt: new Date().toISOString()
+            };
+
+            if (!form.reportValidity()) {
+                return;
+            }
+
+            try {
+                var signups = JSON.parse(localStorage.getItem(signupStorageKey) || "[]");
+                if (!Array.isArray(signups)) {
+                    throw new Error("Saved sign-up data is not a valid list.");
+                }
+
+                var alreadySignedUp = signups.some(function (item) {
+                    return item.email && item.email.toLowerCase() === signup.email;
+                });
+                if (alreadySignedUp) {
+                    status.className = "small mb-3 text-danger";
+                    status.textContent = "This email is already signed up on this browser.";
+                    return;
+                }
+
+                signups.push(signup);
+                localStorage.setItem(signupStorageKey, JSON.stringify(signups));
+                status.className = "small mb-3 text-success";
+                status.textContent = "Thanks, " + signup.name.split(/\s+/)[0] + "! Your details have been saved in this browser.";
+                form.reset();
+                updateSignupButton();
+            } catch (error) {
+                console.error("Sign-up details could not be saved.", error);
+                status.className = "small mb-3 text-danger";
+                status.textContent = "We couldn't save your details. Please check that browser storage is enabled and try again.";
+            }
+        });
+
+        function loadCatalog() {
+            var catalogStatus = document.getElementById("catalogStatus");
+            fetch("assests/data/watches.json")
+                .then(function (response) {
+                    if (!response.ok) {
+                        throw new Error("Catalog request failed with status " + response.status + ".");
+                    }
+                    return response.json();
+                })
+                .then(function (data) {
+                    if (!Array.isArray(data.products)) {
+                        throw new Error("The watch catalog JSON does not contain a products list.");
+                    }
+                    catalog = data.products;
+                    renderProducts("all");
+                })
+                .catch(function (error) {
+                    console.error("Watch catalog could not be loaded.", error);
+                    catalogStatus.textContent = "The watch catalog could not be loaded. Open this site using VS Code Live Server or another local web server.";
+                    catalogStatus.hidden = false;
+                });
         }
 
-        localStorage.setItem("visitorCount", count);
-        document.getElementById("visitorCount").innerHTML = count;
-
-        // Date and time
-        function showTime() {
-            var now = new Date();
-            document.getElementById("dateTime").innerHTML = now.toLocaleString();
-        }
-
+        document.getElementById("currentYear").textContent = String(new Date().getFullYear());
         showTime();
-        setInterval(showTime, 1000);
+        window.setInterval(showTime, 1000);
+        updateVisitorCount();
+        updateSignupButton();
+        loadCatalog();
     </script>
 </body>
 </html>
