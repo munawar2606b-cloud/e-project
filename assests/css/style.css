@@ -46,7 +46,7 @@ h1, h2, h3, .navbar-brand {
 
 /* Navigation */
 .site-nav {
-    background: rgba(255, 255, 255, 0.96);
+    background: rgb(246 246 243);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--line);
     padding: 0.85rem 0;
